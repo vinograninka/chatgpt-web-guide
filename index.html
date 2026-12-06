@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Путеводитель NV по приложению ChatGPT на Mac. Проекты, готовые запросы и первые шаги с Dot.">
+  <meta name="description" content="Путеводитель NV по приложению ChatGPT на Mac. Проекты, готовые запросы и полезные функции Dot.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#121a2b">
   <title>ChatGPT на Mac · Путеводитель NV</title>
@@ -89,16 +89,7 @@
     .copy:hover { background: #f0e5d6; }
     .status { margin-left: .6rem; color: var(--muted); font-size: .8rem; }
     .dot-section { border-top: 1px solid var(--line); }
-    .dot-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1rem; align-items: start; margin-top: 1.65rem; }
-    .dot-steps { margin: 0; padding-left: 1.4rem; }
-    .dot-steps li { padding-left: .25rem; }
-    .dot-steps li + li { margin-top: .75rem; }
-    .dot-steps li::marker { color: #97572f; font-weight: 600; }
-    .dot-steps strong { display: block; }
-    .dot-steps p { margin-top: .15rem; color: var(--muted); }
-    .exercise { padding: clamp(1.1rem, 3vw, 1.65rem); border-radius: 1.2rem; border: 1px solid var(--line); background: var(--card); }
-    .exercise h3 { margin-bottom: .45rem; }
-    .exercise .prompt { margin-top: .75rem; padding: .7rem .8rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--paper); }
+    .dot-section .projects { margin-top: 1.5rem; }
     .support { color: var(--muted); margin-top: 1.35rem; font-size: .9rem; }
     .support + .support { margin-top: .55rem; }
     .more { border-top: 1px solid var(--line); }
@@ -119,7 +110,7 @@
       .top { flex-wrap: wrap; gap: .6rem 1.4rem; }
       .hero-grid { grid-template-columns: 1fr; min-height: 0; padding-block: 2.45rem 3.2rem; }
       .orbit { position: absolute; top: .2rem; right: -6rem; width: min(27rem, 88vw); opacity: .37; }
-      .steps, .projects, .dot-grid, .two-up, .signoff-grid { grid-template-columns: 1fr; }
+      .steps, .projects, .two-up, .signoff-grid { grid-template-columns: 1fr; }
       .steps { gap: .65rem; }
       .step { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); }
       .step p { grid-column: 2; margin-top: .4rem; }
@@ -132,7 +123,7 @@
       .night p, .night em, .night .label { color: black; }
       .orbit, .wave, .links, nav, .copy, footer .pill, .skip { display: none; }
       main section { padding-block: 1.25rem; }
-      .step, details, .exercise, .panel { break-inside: avoid; }
+      .step, details, .panel { break-inside: avoid; }
     }
   </style>
 </head>
@@ -147,17 +138,17 @@
       <nav aria-label="Разделы путеводителя">
         <a href="#start">Первые шаги</a>
         <a href="#projects">Проекты</a>
-        <a href="#dot">Практика с Dot</a>
-        <a href="#helpers">Навыки</a>
+        <a href="#helpers">Помощники</a>
+        <a href="#dot">Что умеет Dot</a>
       </nav>
     </div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1>ChatGPT <em>на Mac</em></h1>
-        <p>Я настроила для вас проекты и помощников. Здесь покажу, как вернуться к ним в приложении и дать первое поручение Dot.</p>
+        <p>Я настроила для вас проекты и помощников. Откройте нужный проект в приложении ChatGPT и начните с одной задачи, которая сейчас под рукой.</p>
         <div class="links">
-          <a href="#start" class="pill primary">Начать работу</a>
-          <a href="https://chatgpt.com/download/" class="pill secondary" target="_blank" rel="noopener noreferrer">Скачать приложение</a>
+          <a href="#projects" class="pill primary">Выбрать проект</a>
+          <a href="#dot" class="pill secondary">Что умеет Dot</a>
         </div>
       </div>
       <svg class="orbit" viewBox="0 0 520 410" fill="none" aria-hidden="true">
@@ -187,26 +178,24 @@
   <main class="wrap">
     <section id="start" aria-labelledby="start-title">
       <p class="label kicker">Первые шаги</p>
-      <h2 id="start-title">Как вернуться к своим проектам</h2>
+      <h2 id="start-title">Как начать работу</h2>
       <ol class="steps">
         <li class="step">
           <span class="number" aria-hidden="true">01</span>
-          <h3>Войдите в приложение</h3>
-          <p>Откройте <strong>ChatGPT</strong> на Mac и войдите в тот же аккаунт, которым пользовались в браузере. Если приложение открылось в Codex, переключитесь на <strong>ChatGPT</strong>.</p>
+          <h3>Откройте проект</h3>
+          <p>В левой панели приложения найдите <strong>«Проекты»</strong> и выберите тему. Если панель скрыта, раскройте её кнопкой в левом верхнем углу.</p>
         </li>
         <li class="step">
           <span class="number" aria-hidden="true">02</span>
-          <h3>Выберите проект</h3>
-          <p>Слева откройте <strong>«Проекты»</strong> и выберите нужный. Для вопроса или черновика подойдёт <strong>«Чат»</strong>. Для разбора выгрузки или подготовки файла используйте <strong>«Работа»</strong>, если этот режим доступен в проекте.</p>
+          <h3>Напишите задачу</h3>
+          <p>Откройте новый чат внутри проекта. Скажите, что нужно получить. Чтобы приложить таблицу или фото, нажмите <strong>«+»</strong> рядом с полем сообщения.</p>
         </li>
         <li class="step">
           <span class="number" aria-hidden="true">03</span>
-          <h3>Отправьте задачу</h3>
-          <p>Напишите, какой результат нужен. Таблицу или фото можно приложить через <strong>«+»</strong>. Уточняйте в том же чате, например «Покажи, откуда взялась эта цифра».</p>
+          <h3>Уточните ответ</h3>
+          <p>Продолжайте в том же чате. Например, «Сократи до трёх пунктов» или «Покажи, откуда взялась эта цифра».</p>
         </li>
       </ol>
-      <p class="support">Если проекты не видны, проверьте аккаунт и раскройте левую панель. Если приложение пока недоступно, откройте свой аккаунт <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">в браузере</a>.</p>
-      <p class="support"><a href="https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app" target="_blank" rel="noopener noreferrer">Справка по приложению ChatGPT</a></p>
     </section>
 
     <section id="projects" aria-labelledby="projects-title">
@@ -258,50 +247,16 @@
       </div>
     </section>
 
-    <section class="dot-section" id="dot" aria-labelledby="dot-title">
-      <h2 id="dot-title">Первое поручение для Dot</h2>
-      <p class="intro">Dot — помощник в ChatGPT со своей перепиской. Вы задаёте результат и условия, а Dot может продолжить работу, пока вы занимаетесь другими делами.</p>
-
-      <div class="dot-grid">
-        <ol class="dot-steps">
-          <li>
-            <strong>Откройте Dot</strong>
-            <p>Найдите Dot в приложении ChatGPT и пройдите начальную настройку, если она появится. Почту, календарь и компьютер на первом шаге можно не подключать.</p>
-          </li>
-          <li>
-            <strong>Дайте одно поручение</strong>
-            <p>Напишите, что нужно сделать, в каком виде показать результат и какими материалами можно пользоваться.</p>
-          </li>
-          <li>
-            <strong>Посмотрите, что получилось</strong>
-            <p>Ответ появится в переписке. Если Dot запустил отдельную задачу, нажмите на его аватар вверху и откройте <strong>«Активность» (Activity)</strong>. Там виден ход работы.</p>
-          </li>
-        </ol>
-
-        <article class="exercise">
-          <h3>Практика на одном примере</h3>
-          <p>Отправьте запрос в чат с Dot.</p>
-          <div class="prompt"><p>Подготовь для флориста чек-лист из пяти пунктов для фото букета перед отправкой клиенту. Ответ дай в этом чате. Используй только это сообщение.</p></div>
-          <p class="support">Когда получите список, уточните задачу в той же переписке.</p>
-          <div class="prompt"><p>Сократи до трёх пунктов. Флористу нужно проверить фото за минуту перед отправкой.</p></div>
-        </article>
-      </div>
-
-      <p class="support">В следующем поручении можно добавить срок или повтор. Чтобы приостановить повторяющуюся задачу, найдите её в <strong>«Запланировано» (Scheduled)</strong> и выберите «Пауза».</p>
-      <p class="support">Если Dot не видно в приложении, проверьте свой аккаунт и откройте <a href="https://chatgpt.com/dots" target="_blank" rel="noopener noreferrer">Dot в браузере</a>. Доступность зависит от тарифа и региона. <a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot" target="_blank" rel="noopener noreferrer">Справка по Dot</a></p>
-    </section>
-
-    <section class="more two-up" id="helpers" aria-label="Навыки и обзор недели">
+    <section class="more two-up" id="helpers" aria-label="Помощники и обзор недели">
       <article class="panel">
-        <h2>Навыки для магазина</h2>
-        <p>В разделе <strong>«Плагины» → «Навыки»</strong> сохранены три сценария для повторяющихся задач.</p>
+        <h2>Помощники</h2>
+        <p>В левой панели откройте <strong>«Плагины» → «Навыки»</strong>. Там уже сохранены три помощника.</p>
         <ul>
           <li><strong>Ревизор маржи</strong> разбирает выгрузки и ищет расхождения.</li>
           <li><strong>Дежурный управляющий</strong> помогает с нестандартным заказом и черновиком ответа.</li>
           <li><strong>Режиссёр смены</strong> собирает тайминг и список кадров.</li>
         </ul>
         <p>Откройте рабочий проект, выберите режим <strong>«Работа»</strong> и попросите применить нужный навык. Запросы из карточек можно отправлять и в обычном режиме <strong>«Чат»</strong>.</p>
-        <a href="https://chatgpt.com/skills" target="_blank" rel="noopener noreferrer">Посмотреть навыки в браузере</a>
       </article>
       <article class="panel">
         <h2>Обзор недели</h2>
@@ -310,6 +265,37 @@
         <p>Если раздела нет в приложении, проверьте расписание в браузере под тем же аккаунтом.</p>
         <a href="https://chatgpt.com/scheduled" target="_blank" rel="noopener noreferrer">Открыть расписание в браузере</a>
       </article>
+    </section>
+
+    <section class="dot-section" id="dot" aria-labelledby="dot-title">
+      <h2 id="dot-title">Что умеет Dot</h2>
+      <p class="intro">Dot может вести поручение в фоне и вернуться к вам с результатом. Для пробы раскройте карточку и отправьте запрос в свою переписку с Dot.</p>
+
+      <div class="projects">
+        <details open>
+          <summary><span><span class="project-name">Ищет идеи в фоне</span><span class="project-purpose">Пока вы работаете, Dot просматривает открытые страницы и собирает примеры со ссылками.</span></span></summary>
+          <div class="prompt"><p>Подбери пять примеров зимних витрин цветочных магазинов из открытых источников. Дай ссылку на каждый и предложи одну идею, которую можно повторить с простым реквизитом.</p></div>
+        </details>
+        <details>
+          <summary><span><span class="project-name">Следит за изменениями</span><span class="project-purpose">Задайте страницу, частоту проверок и повод для сообщения.</span></span></summary>
+          <div class="prompt"><p>Две недели проверяй по вторникам и пятницам в 10:00 по Москве страницу поставщика, которую я пришлю. Напиши сюда со ссылкой, если изменится минимальная сумма заказа. Подтверди расписание.</p></div>
+        </details>
+        <details>
+          <summary><span><span class="project-name">Принимает задачи голосом</span><span class="project-purpose">Нажмите кнопку телефона в чате с Dot и расскажите задачу своими словами. Поручение может продолжиться после звонка.</span></span></summary>
+          <div class="prompt"><p>Я расскажу, что нужно снять на этой неделе. Собери из этого план съёмки и оставь его в чате. Отдельно выпиши, что нужно уточнить у меня.</p></div>
+        </details>
+        <details>
+          <summary><span><span class="project-name">Смотрит фото и файлы</span><span class="project-purpose">Нажмите «+», приложите материал и скажите, что в нём проверить.</span></span></summary>
+          <div class="prompt"><p>Сравни приложенные фото букета. Выбери одно для отправки клиенту по резкости, свету и цвету. Объясни выбор и предложи одну правку для следующего кадра.</p></div>
+        </details>
+        <details>
+          <summary><span><span class="project-name">Запоминает, как вам удобно работать</span><span class="project-purpose">Один раз объясните, в каком виде хотите получать результат и когда нужен ваш ответ.</span></span></summary>
+          <div class="prompt"><p>Запомни моё предпочтение для рабочих задач. Сначала присылай короткий итог, затем ссылки и отдельно пиши, где нужно моё решение. Сообщения для клиентов показывай мне как черновики.</p></div>
+        </details>
+      </div>
+
+      <p class="support"><strong>Где смотреть результат.</strong> Нажмите аватар Dot и откройте <strong>«Активность» (Activity)</strong>. Там видны отдельные поручения и их статус. Если в переписке появился предпросмотр сайта, можно посмотреть, что делает Dot, или временно взять управление браузером. Повторяющиеся проверки можно приостановить в <strong>«Запланировано»</strong>.</p>
+      <p class="support"><a href="https://learn.chatgpt.com/docs/dots" target="_blank" rel="noopener noreferrer">Справка о возможностях Dot</a></p>
     </section>
   </main>
 
